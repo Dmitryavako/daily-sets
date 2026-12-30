@@ -35,7 +35,8 @@ a {
   text-decoration: none;
 }
 
-main a {
+main a,
+.languages a:not([aria-current]) {
   color: var(--link);
   text-decoration: underline;
   text-underline-offset: 0.18em;
@@ -104,12 +105,30 @@ a:focus-visible {
 }
 
 .site-nav [aria-current="page"] {
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .languages {
-  gap: 0.25rem;
+  position: relative;
+  flex-wrap: nowrap;
+  gap: 0;
   margin-inline-start: auto;
+}
+
+.languages::before {
+  content: "/" / "";
+  order: 1;
+  color: var(--muted);
+}
+
+.languages::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: -0.75rem;
+  block-size: 1rem;
+  margin-block: auto;
+  border-inline-end: 1px solid var(--line);
 }
 
 .languages a {
@@ -117,9 +136,13 @@ a:focus-visible {
   min-inline-size: 2.75rem;
 }
 
+.languages a:last-child {
+  order: 2;
+}
+
 .languages [aria-current="true"] {
   color: var(--text);
-  font-weight: 650;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -181,6 +204,10 @@ section {
 @media (max-width: 39rem) {
   .site-header {
     column-gap: 0.75rem;
+  }
+
+  .languages::after {
+    display: none;
   }
 
   .site-nav {
