@@ -46,102 +46,112 @@
   <main class="wrap">
     <article class="localized" id="main-en" lang="en" tabindex="-1" aria-labelledby="title-en">
       <h1 id="title-en">Privacy Policy</h1>
-      <p class="metadata">Effective <time datetime="2026-12-30">December 30, 2026</time>.</p>
-      <p>This policy applies to Daily Sets — Workout Diary for Android (com.workout.diary), developed by Dzmitry Avakyan. Daily Sets works offline without registration. You manage your own entries and backups. Section 7 covers visits to this website. The English and Russian texts are versions of the same policy.</p>
+      <p class="intro">This policy applies to Daily Sets — Workout Diary for Android (com.workout.diary), developed by Dzmitry Avakyan. The diary works offline without registration. You manage your own entries and backups. The English and Russian texts are versions of the same policy.</p>
       <section>
-        <h2>1. Data stored and used on your device</h2>
-        <p>Your workout plans, custom exercises, workout results, notes, settings and unfinished workouts are stored in the app’s local SQLite database. Results can include workout dates, sets, reps, weights, durations and distances. Your first name, last name, height and body weight may still be stored if you entered them in an earlier version.</p>
-        <p>The app uses this data to maintain your diary, resume unfinished workouts and calculate progress and statistics on your device. The developer does not have automatic access to your diary, and the app does not automatically sync it to a server.</p>
+        <h2>Data storage</h2>
+        <p>Your workout plans, custom exercises, results, notes, settings and unfinished workouts are stored on your device. Results can include dates, sets, reps, weights, durations and distances. Your first name, last name, height and body weight may still be stored if you entered them in an earlier version.</p>
+        <p>The app calculates statistics and progress on your device. The developer does not automatically have access to your diary.</p>
       </section>
       <section>
-        <h2>2. Accounts, tracking and device access</h2>
-        <p>Daily Sets has no app accounts or ads and does not access advertising identifiers. It does not use analytics tools to track your activity in the app or automatically send crash reports to the developer. Workout data is entered by you or restored from a backup you select. The app does not read Health Connect, location or fitness sensors.</p>
-        <p>Opening Telegram support hands an HTTPS link to your device’s browser or Telegram app. Backup and restore use Android’s file picker to access the file or folder you choose.</p>
+        <h2>Privacy</h2>
+        <p>The app has no accounts or ads and does not access advertising identifiers. It does not use analytics tools to track your activity or automatically send crash reports to the developer. It does not read Health Connect, location or fitness sensors.</p>
       </section>
       <section>
-        <h2>3. Backups and security</h2>
-        <p>On Android, you can save a backup in a location you choose. It includes workouts, results, settings and any saved profile details. It excludes the current state of an unfinished workout. Restoring a backup replaces your current data.</p>
+        <h2>Backups</h2>
+        <p>On Android, you can save a backup in a location you choose. It includes workouts, results, settings and any saved profile details, but not the current state of an unfinished workout. Restoring a backup replaces your current data.</p>
         <ul>
-          <li>The app stores its database in private app storage and uses temporary Android access to the selected file or folder. During restore, it keeps a private temporary copy and, when needed, a safety copy of your current diary. It removes them when they are no longer needed for verification or recovery.</li>
-          <li>The app does not encrypt the exported file. Store it where only you can access it. If you choose a cloud service, it may sync the file under its own privacy policy.</li>
-          <li>The app is configured to exclude its internal data from Android’s standard cloud backup and device transfer. Phone manufacturers’ transfer tools may work differently.</li>
+          <li>The installed app uses temporary Android access to the file or folder you choose. During restore, it keeps a private temporary copy and, when needed, a safety copy of your current diary. It removes them when they are no longer needed for verification or recovery.</li>
+          <li>The app does not encrypt the file. Store it where only you can access it. If you choose a cloud service, it may sync the file to other devices.</li>
+          <li>The app is configured to exclude its internal data from standard Android cloud backup and device transfer. Phone manufacturers’ transfer tools may work differently.</li>
         </ul>
       </section>
       <section>
-        <h2>4. Optional Telegram support</h2>
-        <p>Contacting the developer through Telegram is optional. The link to @DailySetsBot includes the request category and the selected language. The app does not automatically send your diary, workout history or diagnostics.</p>
+        <h2>Contacting support</h2>
+        <p>You can contact support through Telegram or email the developer at <a href="mailto:dailysets.app@gmail.com">dailysets.app@gmail.com</a>. The app opens your email app with the recipient and the subject you chose. It does not send an email or attach your diary, profile, diagnostics or backups. You decide what to send. A parent or guardian can also write on your behalf.</p>
         <ul>
-          <li>To handle your request, the bot receives the messages and attachments you send and may receive Telegram account details, such as your account ID, display name, username and language. Messages and supported attachments may be copied to a private Telegram support group so the developer can reply.</li>
-          <li>The support service uses Cloudflare Workers and D1. D1 stores chat and message IDs, language, category and delivery records to route replies and prevent duplicate deliveries. Message text and attachments stay in Telegram.</li>
+          <li>The developer’s Gmail mailbox receives your email address, any sender name, the message and any attachments you choose to send. The developer uses this information to reply and handle your request. Google and your chosen email provider handle email under their own privacy policies. Please do not send a diary backup or sensitive information.</li>
+          <li>When you choose Telegram, the app opens @DailySetsBot and passes the request category and interface language. Telegram’s terms require users to be at least 18 to sign up in the EU, the United Kingdom and Australia. Use email if you cannot use Telegram under its terms. When Telegram delivers a bot update, Cloudflare Workers processes message text, attachment metadata and account details supplied by Telegram, such as account ID, display name, username and language, to handle the request. The Worker does not download attachment files. Supported messages and attachments may be copied within Telegram to a private support group.</li>
+          <li>Cloudflare D1 stores chat and message IDs, language, request category, and update IDs and delivery state used to prevent duplicate deliveries. Message text, attachment files, names and usernames are not stored in D1.</li>
         </ul>
-        <p>The support service communicates with Telegram over HTTPS. See the <a href="https://telegram.org/privacy">Telegram Privacy Policy</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> for how those services handle data.</p>
+        <p>Telegram, Cloudflare and any file provider you choose have their own privacy policies.</p>
       </section>
       <section>
-        <h2>5. Retention and deletion</h2>
-        <p>Your diary entries stay on your device until you delete them. To remove all local app data, clear the app’s storage in Android settings. Delete exported backups separately from the locations where you saved them.</p>
-        <p>Copies in the private Telegram support group are set to auto-delete after 14 days. The original conversation in your Telegram chat is governed by your chat settings and Telegram’s policy. The group’s timer does not delete that conversation.</p>
-        <p>Support routing records and saved chat preferences are configured to expire after 30 days, and delivery records after two days. The service is configured to remove expired records daily. Deleted D1 records may remain in Cloudflare’s recovery history for up to seven more days.</p>
-        <p>Deleting a Telegram message may leave support copies and service records. To request deletion of support data, <a href="../support/index.html#en">contact the developer through Support</a>. If possible, use the same Telegram chat and give the approximate date so the request can be located. Telegram and any file provider you chose manage the data they hold under their own policies.</p>
+        <h2>Deleting data</h2>
+        <p>Your diary entries stay on your device until you delete them. To remove all local app data, clear the app’s storage in Android settings. Delete saved backups separately.</p>
+        <ul>
+          <li>Email correspondence is kept as needed to respond, follow up and handle support or privacy requests.</li>
+          <li>Copies in the private Telegram support group are configured to auto-delete after 14 days. The group’s timer does not delete the original conversation, which follows Telegram’s policy and your chat settings. In D1, chat preferences and reply routes are configured to expire after 30 days and delivery records after two days. Expired records are scheduled for daily cleanup. Deleted D1 records may remain in Cloudflare’s recovery history for up to seven more days.</li>
+        </ul>
+        <p>Email <a href="mailto:dailysets.app@gmail.com">dailysets.app@gmail.com</a> to request deletion of data held by support. Give the approximate date and only the details needed to locate the request. The developer will review which records they control. Your email or Telegram provider handles your own copies and records under its policies.</p>
       </section>
       <section>
-        <h2>6. Privacy contact and policy updates</h2>
-        <p>For privacy questions or requests, contact Dzmitry Avakyan via <a href="https://t.me/DailySetsBot?start=contact_en">@DailySetsBot on Telegram</a>. In the app, go to <strong>Settings → Help &amp; Feedback → Contact the developer</strong>.</p>
-        <p>If we change how we handle your data, we will publish an updated policy and its effective date on this page.</p>
+        <h2>Policy updates</h2>
+        <p>First published December 30, 2026. This revision takes effect when the updated online policy is published. If we change how we handle your data, we will publish an updated policy and its effective date.</p>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>For privacy questions or requests, email Dzmitry Avakyan at <a href="mailto:dailysets.app@gmail.com">dailysets.app@gmail.com</a>.</p>
+        <p>For privacy questions, go to Settings → Help &amp; Feedback.</p>
       </section>
       <section class="website-policy">
-        <h2>7. Visiting this website</h2>
+        <h2>Visiting this website</h2>
         <p>This website is hosted on GitHub Pages. GitHub logs and stores visitors’ IP addresses for security, including when visitors are signed out. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> for GitHub’s practices.</p>
-        <p>This website does not use analytics, tracking scripts, advertising or analytics cookies. It has no forms or account features and does not access your workout diary. If you follow a Telegram link, the optional support practices described above apply.</p>
+        <p>This website does not use analytics, tracking scripts, advertising or analytics cookies. It has no forms or account features and does not access your workout diary. If you send an email using a support link, the support practices described above apply.</p>
       </section>
     </article>
     <article class="localized" id="main-ru" lang="ru" tabindex="-1" aria-labelledby="title-ru">
       <h1 id="title-ru">Политика конфиденциальности</h1>
-      <p class="metadata">Действует с <time datetime="2026-12-30">30 декабря 2026 года</time>.</p>
-      <p>Эта политика относится к приложению «Зачёт — дневник тренировок» для Android (com.workout.diary). Разработчик — Дмитрий Авакьян (Dzmitry Avakyan). Приложение работает офлайн и не требует регистрации. Вы самостоятельно управляете своими записями и резервными копиями. Раздел 7 касается посещений этого сайта. Русский и английский тексты — две версии одной политики.</p>
+      <p class="intro">Эта политика относится к приложению «Зачёт — дневник тренировок» для Android (com.workout.diary). Разработчик — Дмитрий Авакьян (Dzmitry Avakyan). Дневник работает без регистрации и подключения к интернету. Вы самостоятельно управляете записями и резервными копиями. Русский и английский тексты — две версии одной политики.</p>
       <section>
-        <h2>1. Хранение и использование данных на устройстве</h2>
-        <p>Планы тренировок, пользовательские упражнения, результаты, заметки, настройки и сведения о незавершённых тренировках сохраняются в локальной базе данных SQLite приложения. Результаты могут включать даты тренировок, подходы, повторения, веса, время и дистанции. Если вы указывали имя, фамилию, рост и вес тела в прежних версиях, эти сведения могут оставаться на устройстве.</p>
-        <p>Приложение использует эти данные для ведения дневника, продолжения незавершённых тренировок и расчёта статистики и показателей прогресса на устройстве. Разработчик не получает автоматического доступа к дневнику, а приложение не синхронизирует его с сервером автоматически.</p>
+        <h2>Хранение данных</h2>
+        <p>Планы тренировок, пользовательские упражнения, результаты, заметки, настройки и сведения о незавершённых тренировках сохраняются на вашем устройстве. Результаты могут включать даты, подходы, повторения, веса, время и дистанции. Если вы указывали имя, фамилию, рост и вес тела в прежних версиях, эти сведения могут оставаться на устройстве.</p>
+        <p>Статистика и показатели прогресса рассчитываются непосредственно в приложении. Разработчик не получает автоматического доступа к вашему дневнику.</p>
       </section>
       <section>
-        <h2>2. Учётные записи, отслеживание и доступ к устройству</h2>
-        <p>В приложении нет учётных записей и рекламы. Приложение не обращается к рекламным идентификаторам. В нём нет инструментов отслеживания действий пользователей, и оно не отправляет разработчику отчёты о сбоях автоматически. Вы вводите тренировочные данные сами или восстанавливаете их из выбранной резервной копии. Приложение не считывает данные Health Connect, местоположения или фитнес-датчиков.</p>
-        <p>При открытии поддержки приложение передаёт HTTPS-ссылку браузеру или Telegram на вашем устройстве. Для резервного копирования и восстановления приложение обращается к файлу или папке, которые вы выбираете в системном окне Android.</p>
+        <h2>Конфиденциальность</h2>
+        <p>В приложении нет учётных записей и рекламы. Приложение не обращается к рекламным идентификаторам, не использует инструменты аналитики для отслеживания ваших действий и не отправляет разработчику отчёты о сбоях автоматически. Оно не считывает данные Health Connect, местоположения или фитнес-датчиков.</p>
       </section>
       <section>
-        <h2>3. Резервное копирование и защита данных</h2>
+        <h2>Резервное копирование</h2>
         <p>На Android вы можете сохранить резервную копию и выбрать место её хранения. Копия содержит тренировки, результаты, настройки и сохранённые сведения профиля. Текущее состояние незавершённой тренировки в неё не входит. При восстановлении текущие данные заменяются содержимым копии.</p>
         <ul>
-          <li>База данных находится в закрытом хранилище приложения. Приложение использует временный доступ Android к выбранному файлу или папке. При восстановлении оно создаёт внутреннюю временную копию и при необходимости защитную копию текущего дневника. Приложение удаляет их, когда они больше не нужны для проверки или восстановления.</li>
-          <li>Приложение не шифрует экспортированный файл. Храните его в месте, доступном только вам. Выбранный облачный сервис может синхронизировать файл и обрабатывать его по своей политике конфиденциальности.</li>
+          <li>Установленное приложение использует временный доступ Android к выбранному файлу или папке. При восстановлении оно создаёт внутреннюю временную копию и при необходимости защитную копию текущего дневника. Приложение удаляет их, когда они больше не нужны для проверки или восстановления.</li>
+          <li>Приложение не шифрует файл. Храните его в месте, доступном только вам. Выбранный облачный сервис может синхронизировать файл с другими устройствами.</li>
           <li>Приложение настроено так, чтобы исключать внутренние данные из стандартного облачного резервного копирования и переноса данных Android. Средства переноса производителя телефона могут работать иначе.</li>
         </ul>
       </section>
       <section>
-        <h2>4. Добровольное обращение в поддержку через Telegram</h2>
-        <p>Обращение к разработчику через Telegram добровольное. Ссылка на @DailySetsBot содержит тему обращения и выбранный язык. Дневник, история тренировок и диагностика автоматически не передаются.</p>
+        <h2>Обращение в поддержку</h2>
+        <p>Вы можете связаться с поддержкой через Telegram или написать разработчику на <a href="mailto:dailysets.app@gmail.com">dailysets.app@gmail.com</a>. Приложение открывает почтовый клиент и подставляет адрес и выбранную тему. Оно не отправляет письмо и не прикладывает дневник, данные профиля, диагностику или резервные копии. Вы сами решаете, что отправить. Родитель или опекун также может написать от вашего имени.</p>
         <ul>
-          <li>Для обработки обращения бот получает отправленные вами сообщения и вложения. Бот может получить сведения аккаунта Telegram, например идентификатор аккаунта, отображаемое имя, имя пользователя и язык. Сообщения и поддерживаемые вложения могут копироваться в закрытую группу в Telegram, чтобы разработчик мог ответить.</li>
-          <li>Служба поддержки использует Cloudflare Workers и D1. В D1 хранятся идентификаторы чата и сообщений, язык, тема обращения и записи о доставке. Эти данные нужны для доставки ответов и предотвращения повторной доставки. Текст сообщений и вложения остаются в Telegram.</li>
+          <li>В почтовый ящик разработчика в Gmail поступают ваш адрес, имя отправителя, если оно указано, текст письма и вложения, которые вы решили отправить. Разработчик использует эти сведения, чтобы ответить и обработать обращение. Google и ваш почтовый сервис обрабатывают переписку по своим политикам конфиденциальности. Пожалуйста, не отправляйте резервную копию дневника и конфиденциальные сведения.</li>
+          <li>Если вы выбираете Telegram, приложение открывает @DailySetsBot и передаёт тему обращения и язык интерфейса. По правилам Telegram для регистрации в ЕС, Великобритании и Австралии нужно быть не младше 18 лет. Если вы не можете пользоваться Telegram по его правилам, выберите электронную почту. Когда Telegram передаёт боту обновление, Cloudflare Workers обрабатывает текст сообщения, метаданные вложений и переданные Telegram сведения аккаунта, например идентификатор аккаунта, отображаемое имя, имя пользователя и язык. Эти данные используются для обработки обращения. Worker не скачивает файлы вложений. Сообщения и поддерживаемые вложения могут копироваться внутри Telegram в закрытую группу поддержки.</li>
+          <li>В Cloudflare D1 хранятся идентификаторы чатов и сообщений, язык, тема обращения, а также идентификаторы обновлений и состояние доставки для предотвращения повторной доставки. Текст сообщений, файлы вложений, имена и имена пользователей в D1 не сохраняются.</li>
         </ul>
-        <p>Служба поддержки взаимодействует с Telegram по HTTPS. Подробнее об обработке данных этими сервисами рассказано в политиках конфиденциальности <a href="https://telegram.org/privacy">Telegram</a> и <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
+        <p>У Telegram, Cloudflare и выбранного вами поставщика файловых услуг действуют собственные политики конфиденциальности.</p>
       </section>
       <section>
-        <h2>5. Сроки хранения и удаление данных</h2>
-        <p>Записи дневника остаются на устройстве, пока вы их не удалите. Для полного удаления локальных данных очистите данные приложения в настройках Android. Экспортированные резервные копии удаляются отдельно из мест, куда вы их сохранили.</p>
-        <p>Для копий в закрытой группе поддержки Telegram включено автоматическое удаление через 14 дней. Исходная переписка в вашем чате хранится по правилам Telegram и настройкам чата. Таймер группы её не удаляет.</p>
-        <p>Настройки чата и записи, необходимые для доставки ответов, действуют 30 дней, записи о доставке — два дня. Служба настроена на ежедневное удаление записей с истёкшим сроком. Удалённые записи D1 могут оставаться в истории восстановления Cloudflare ещё до семи дней.</p>
-        <p>После удаления сообщения в Telegram у поддержки могут остаться копии и служебные записи. Чтобы запросить удаление данных обращения, <a href="../support/index.html#ru">свяжитесь с разработчиком через раздел «Поддержка»</a>. Если возможно, напишите в том же чате Telegram и укажите примерную дату, чтобы разработчик мог найти обращение. Telegram и выбранный вами поставщик файловых услуг обрабатывают свои копии по собственным правилам.</p>
+        <h2>Удаление данных</h2>
+        <p>Записи дневника остаются на устройстве, пока вы их не удалите. Для полного удаления локальных данных очистите данные приложения в настройках Android. Резервные копии удаляются отдельно.</p>
+        <ul>
+          <li>Переписка по почте хранится столько, сколько нужно, чтобы ответить, продолжить работу с обращением и обработать запросы в поддержку или по вопросам конфиденциальности.</li>
+          <li>Для копий в закрытой группе поддержки Telegram настроено автоматическое удаление через 14 дней. Таймер группы не удаляет исходную переписку, которая хранится по правилам Telegram и настройкам вашего чата. В D1 для настроек чата и записей, необходимых для доставки ответов, настроен срок 30 дней, для записей о доставке — два дня. Удаление просроченных записей запланировано ежедневно. Удалённые записи D1 могут оставаться в истории восстановления Cloudflare ещё до семи дней.</li>
+        </ul>
+        <p>Чтобы запросить удаление данных обращения у поддержки, напишите на <a href="mailto:dailysets.app@gmail.com">dailysets.app@gmail.com</a>. Укажите примерную дату и только сведения, нужные для поиска обращения. Разработчик проверит, какие записи находятся под его контролем. Ваш почтовый сервис или Telegram обрабатывает ваши копии и записи по своим правилам.</p>
       </section>
       <section>
-        <h2>6. Контакты и обновление политики</h2>
-        <p>По вопросам конфиденциальности и запросам напишите Дмитрию Авакьяну через <a href="https://t.me/DailySetsBot?start=contact_ru">@DailySetsBot в Telegram</a>. В приложении откройте <strong>«Настройки» → «Помощь и обратная связь» → «Написать разработчику»</strong>.</p>
-        <p>При изменении порядка обработки данных мы опубликуем на этой странице обновлённую политику и дату её вступления в силу.</p>
+        <h2>Обновление политики</h2>
+        <p>Впервые опубликована 30 декабря 2026 года. Эта редакция вступает в силу после публикации обновлённой политики на сайте. При изменении порядка обработки данных мы опубликуем обновлённую политику и дату её вступления в силу.</p>
+      </section>
+      <section>
+        <h2>Контакты</h2>
+        <p>По вопросам конфиденциальности и с запросами напишите Дмитрию Авакьяну на <a href="mailto:dailysets.app@gmail.com">dailysets.app@gmail.com</a>.</p>
+        <p>По вопросам конфиденциальности воспользуйтесь разделом «Настройки» → «Помощь и обратная связь».</p>
       </section>
       <section class="website-policy">
-        <h2>7. Посещение этого сайта</h2>
+        <h2>Посещение этого сайта</h2>
         <p>Сайт размещён на GitHub Pages. GitHub записывает и хранит IP-адреса посетителей в целях безопасности, в том числе когда посетители не вошли в GitHub. Подробнее см. в <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">разделе о сборе данных GitHub Pages</a> и в <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">политике конфиденциальности GitHub</a>.</p>
-        <p>На этом сайте нет аналитики, скриптов отслеживания, рекламы и аналитических файлов cookie. На сайте нет форм и учётных записей, и он не получает доступ к вашему дневнику. Если вы перейдёте по ссылке в Telegram, применяются описанные выше правила добровольного обращения в поддержку.</p>
+        <p>На этом сайте нет аналитики, скриптов отслеживания, рекламы и аналитических файлов cookie. На сайте нет форм и учётных записей, и он не получает доступ к вашему дневнику. Если вы отправите письмо по ссылке поддержки, применяются описанные выше правила обращения в поддержку.</p>
       </section>
     </article>
   </main>
