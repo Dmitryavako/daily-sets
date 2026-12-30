@@ -31,11 +31,17 @@ body:has(#ru:target, #main-ru:target) .localized[lang="en"] {
 }
 
 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+main a {
   color: var(--link);
+  text-decoration: underline;
   text-underline-offset: 0.18em;
 }
 
-a:hover {
+main a:hover {
   text-decoration-thickness: 2px;
 }
 
